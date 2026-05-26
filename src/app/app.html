@@ -1,0 +1,41 @@
+<div class="min-h-screen bg-gray-50 text-gray-900">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" routerLink="/">Gestión de Cursos</a>
+            <!-- Nav buttons removed as requested: actions moved into component panels -->
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row g-4">
+            <div class="col-12 col-md-8">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h2 class="card-title mb-3">Panel</h2>
+                        <div class="mb-3">
+                            <router-outlet></router-outlet>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">Acciones rápidas</h5>
+                        <p class="card-text text-muted">Atajos disponibles dentro de cada panel.</p>
+                        <ul class="list-unstyled small mb-0">
+                            <li class="mb-1">• Usa los botones dentro de la lista para ver detalles.</li>
+                            <li class="mb-1">• Utiliza el formulario de "Agregar" para crear cursos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-white border-top py-3">
+        <div class="container text-center small text-muted">&copy; 2026 Gestión Cursos</div>
+    </footer>
+</div>

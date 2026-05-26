@@ -1,0 +1,21 @@
+<div class="card">
+    <div class="card-body">
+        <h3 class="card-title mb-3">Agregar Nuevo Curso</h3>
+
+        <form #form="ngForm" (ngSubmit)="agregarCurso()">
+            <div class="mb-3">
+                <input class="form-control" type="text" placeholder="Nombre" [(ngModel)]="nuevoCurso.nombre" name="nombre" required>
+            </div>
+            <div class="mb-3">
+                <input class="form-control" type="text" placeholder="Profesor" [(ngModel)]="nuevoCurso.profesor" name="profesor" required>
+            </div>
+            <div class="mb-3">
+                <input class="form-control" type="number" placeholder="Créditos" [(ngModel)]="nuevoCurso.creditos" name="creditos" required min="0" step="1">
+            </div>
+            <div class="d-flex gap-2">
+                <button class="btn btn-success" type="submit" [disabled]="form.invalid">Guardar</button>
+                <a class="btn btn-outline-secondary" routerLink="/">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>
